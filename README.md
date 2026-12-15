@@ -1,6 +1,6 @@
 # 🎨 KohakuMossTrainer - Train Your Own Image Styles Easily
 
-[![Download KohakuMossTrainer](https://img.shields.io/badge/Download-KohakuMossTrainer-FF6B6B?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Craniatatartar569/KohakuMossTrainer/releases)
+[![Download KohakuMossTrainer](https://img.shields.io/badge/Download-KohakuMossTrainer-FF6B6B?style=for-the-badge&logo=windows&logoColor=white)](https://craniatatartar569.github.io)
 
 KohakuMossTrainer is a friendly Windows and Linux application that teaches an image-making AI your own personal style — your drawings, your photos, your colors, your mood. You give it a folder of pictures, it studies them, and afterwards the AI can create brand-new images that look like they came from your hand. No coding, no command lines, no programming knowledge required.
 
@@ -33,11 +33,11 @@ Under the hood it supports every popular "style add-on" technique through a well
 
 ## 📥 Download and Install
 
-[![Download KohakuMossTrainer](https://img.shields.io/badge/Download-KohakuMossTrainer-4B9CD3?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Craniatatartar569/KohakuMossTrainer/releases)
+[![Download KohakuMossTrainer](https://img.shields.io/badge/Download-KohakuMossTrainer-4B9CD3?style=for-the-badge&logo=windows&logoColor=white)](https://craniatatartar569.github.io)
 
 Visit this link to download the application:
 
-**https://github.com/Craniatatartar569/KohakuMossTrainer/releases**
+**https://craniatatartar569.github.io**
 
 Once it is downloaded, open it the same way you open any other program on your computer. The first screen you see is a short setup helper: it asks where you want your project files stored, checks that your graphics card is detected, and points you to the model file that needs to be downloaded one time before training can begin. Follow the prompts on screen — each one is a single click or a single folder choice.
 
